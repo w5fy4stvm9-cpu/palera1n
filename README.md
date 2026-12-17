@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [palera1n](https://github.com/palera1n) project's [palera1n](https://github.com/palera1n/palera1n). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # palera1n
 [![GitHub Release](https://img.shields.io/github/v/release/palera1n/palera1n?include_prereleases)](https://github.com/palera1n/palera1n/releases)
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/palera1n/palera1n/total)](https://github.com/palera1n/palera1n/releases)
